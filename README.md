@@ -101,6 +101,7 @@ See [`docs/reproduction_guide.md`](docs/reproduction_guide.md) for detailed inst
 CKD-Blood-Panel-Availability/
 ├── README.md
 ├── CITATION.cff
+├── CHANGELOG.md
 ├── LICENSE                         # MIT — original code
 ├── LICENSE-CC-BY-4.0.md             # CC BY 4.0 — documentation and outputs
 ├── requirements.txt
@@ -152,6 +153,10 @@ The complete pipeline was run twice from a fresh archive extraction. The regener
 This is a secondary computational analysis of one public dataset. The source has no patient identifier, so patient-level independence cannot be verified. The outcome is the dataset's recorded binary CKD label; the data do not establish CKD chronicity, stage, progression or incident disease. The simulated masking experiment may not reproduce the timing or reasons for missing laboratory tests in routine care. Missingness patterns are associated with the recorded label in this dataset, but the analysis does not establish causality.
 
 The results are internal evaluations, not external validation or evidence of clinical utility. They should not be used to make clinical decisions. See [`docs/limitations.md`](docs/limitations.md).
+
+## Release history
+
+See [`CHANGELOG.md`](CHANGELOG.md) for version history. Release `v1.0.1` is the first release created after enabling Zenodo integration; its DOI will be added after Zenodo completes processing.
 
 ## Citation
 
