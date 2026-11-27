@@ -101,7 +101,8 @@ See [`docs/reproduction_guide.md`](docs/reproduction_guide.md) for detailed inst
 CKD-Blood-Panel-Availability/
 ├── README.md
 ├── CITATION.cff
-├── LICENSE
+├── LICENSE                         # MIT — original code
+├── LICENSE-CC-BY-4.0.md             # CC BY 4.0 — documentation and outputs
 ├── requirements.txt
 ├── run_all.py
 ├── data/
@@ -111,6 +112,7 @@ CKD-Blood-Panel-Availability/
 ├── docs/
 │   ├── data_dictionary.md
 │   ├── limitations.md
+    │   ├── licensing.md
 │   ├── methodology.md
 │   └── reproduction_guide.md
 ├── figures/
@@ -155,6 +157,12 @@ The results are internal evaluations, not external validation or evidence of cli
 
 If you use this repository, cite the software using [`CITATION.cff`](CITATION.cff). The manuscript has not yet been assigned a publication DOI. The UCI dataset should also be cited using its DOI, [10.24432/C5G020](https://doi.org/10.24432/C5G020).
 
-## License status
+## Licenses
 
-The dataset's upstream license is CC BY 4.0. The license for the authors' original code, notebooks, figures and documentation is **pending confirmation by all rights holders**. The included [`LICENSE`](LICENSE) file records this status; do not assume that the original research materials have already been released under an open-source license. This must be resolved before public release.
+The authors have approved the following licenses for the original research materials:
+
+- **MIT License:** original Python source code, Jupyter notebooks and executable workflow/configuration files. See [`LICENSE`](LICENSE).
+- **CC BY 4.0:** original project documentation, figures and generated research outputs, to the extent the authors hold the relevant rights. See [`LICENSE-CC-BY-4.0.md`](LICENSE-CC-BY-4.0.md).
+- **UCI dataset:** the normalized dataset is redistributed under the upstream UCI dataset's CC BY 4.0 license and attribution requirements. See [`data/README.md`](data/README.md).
+
+Third-party material and software dependencies retain their own licenses. The license scopes, exclusions and recommended attribution are documented in [`docs/licensing.md`](docs/licensing.md).
