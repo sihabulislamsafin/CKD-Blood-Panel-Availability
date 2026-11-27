@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Chronic Kidney Disease Classification Under Simulated Loss of Four Hematological Measurements
 
 **Repository name:** `ckd-blood-panel-availability`  
@@ -142,6 +141,10 @@ Important machine-readable outputs include:
 
 Read the corresponding Step 2 and Step 3 READMEs before interpreting the outputs. Repeated split evaluations and overlapping subgroups must not be counted as independent records.
 
+## Reproducibility test status
+
+The complete pipeline was run twice from a fresh archive extraction. The regenerated analysis tables and calibration figure were byte-identical to the supplied outputs. The independent test used Python 3.13.5 with the exact pinned package versions; the supplied original run manifests record Python 3.12.14. The Step 3 primary-prediction reference check passed across these environments. A GitHub Actions workflow is included to run the full pipeline under Python 3.12.14 after this update is pushed. See [`docs/reproducibility_test_report.md`](docs/reproducibility_test_report.md) for the full test record and the remaining exact-version confirmation.
+
 ## Scope and limitations
 
 This is a secondary computational analysis of one public dataset. The source has no patient identifier, so patient-level independence cannot be verified. The outcome is the dataset's recorded binary CKD label; the data do not establish CKD chronicity, stage, progression or incident disease. The simulated masking experiment may not reproduce the timing or reasons for missing laboratory tests in routine care. Missingness patterns are associated with the recorded label in this dataset, but the analysis does not establish causality.
@@ -155,6 +158,3 @@ If you use this repository, cite the software using [`CITATION.cff`](CITATION.cf
 ## License status
 
 The dataset's upstream license is CC BY 4.0. The license for the authors' original code, notebooks, figures and documentation is **pending confirmation by all rights holders**. The included [`LICENSE`](LICENSE) file records this status; do not assume that the original research materials have already been released under an open-source license. This must be resolved before public release.
-=======
-# CKD-Blood-Panel-Availability
->>>>>>> 62ae557500f936faf6f64523ca981ce0fe703c11
