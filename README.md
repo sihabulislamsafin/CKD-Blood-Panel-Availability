@@ -1,9 +1,11 @@
 # Chronic Kidney Disease Classification Under Simulated Loss of Four Hematological Measurements
 
+[![DOI](https://zenodo.org/badge/github/1473891747.svg)](https://doi.org/10.5281/zenodo.24598188)
+
 **Repository name:** `ckd-blood-panel-availability`  
 **Authors:** Sihabul Islam Safin and Ferdous Ara  
 **Affiliation:** Department of Computer Science & Engineering, BGC Trust University Bangladesh, Chattogram, Bangladesh  
-**Research status:** Materials prepared for a submitted original research manuscript. This repository draft has not yet been assigned a public GitHub URL or archival DOI.
+**Research status:** Materials prepared for a submitted original research manuscript. The public GitHub repository and Zenodo archive are available; the manuscript itself has not yet been assigned a publication DOI.
 
 ## Overview
 
@@ -156,11 +158,15 @@ The results are internal evaluations, not external validation or evidence of cli
 
 ## Release history
 
-See [`CHANGELOG.md`](CHANGELOG.md) for version history. Release `v1.0.1` is the first release created after enabling Zenodo integration; its DOI will be added after Zenodo completes processing.
+See [`CHANGELOG.md`](CHANGELOG.md) for version history. Release `v1.0.1` is archived on Zenodo. Its version-specific DOI is [10.5281/zenodo.24598189](https://doi.org/10.5281/zenodo.24598189). The Concept DOI [10.5281/zenodo.24598188](https://doi.org/10.5281/zenodo.24598188) resolves to the latest version of this software archive.
 
 ## Citation
 
-If you use this repository, cite the software using [`CITATION.cff`](CITATION.cff). The manuscript has not yet been assigned a publication DOI. The UCI dataset should also be cited using its DOI, [10.24432/C5G020](https://doi.org/10.24432/C5G020).
+If you use this repository, cite the software using [`CITATION.cff`](CITATION.cff). For the archived `v1.0.1` release, use this version-specific citation:
+
+> Safin, S. I., & Ara, F. (2026). *CKD Classification Under Simulated Loss of Four Hematological Measurements: Research Code and Analysis Materials* (Version v1.0.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24598189
+
+For a citation that resolves to the latest archived version, use the [Zenodo Concept DOI](https://doi.org/10.5281/zenodo.24598188). The manuscript itself has not yet been assigned a publication DOI. The UCI dataset should also be cited using its DOI, [10.24432/C5G020](https://doi.org/10.24432/C5G020).
 
 ## Licenses
 
