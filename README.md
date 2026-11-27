@@ -8,7 +8,7 @@ Sihabul Islam Safin · Ferdous Ara
 
 Department of Computer Science & Engineering, BGC Trust University Bangladesh, Chattogram, Bangladesh
 
-[![DOI](https://zenodo.org/badge/github/1473891747.svg)](https://doi.org/10.5281/zenodo.24598188)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24598188-1682D4?logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.24598188)
 ![Python](https://img.shields.io/badge/Python-3.12.14-3776AB?logo=python&logoColor=white)
 ![Code license](https://img.shields.io/badge/code-MIT-green)
 ![Docs license](https://img.shields.io/badge/docs%20%26%20outputs-CC%20BY%204.0-lightgrey)
