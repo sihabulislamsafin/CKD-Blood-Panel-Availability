@@ -1,0 +1,26 @@
+csv_column,codebook_alias,description,unit_or_levels,analysis_type,primary_role,missing_n,missing_pct,missing_ckd_n,missing_notckd_n
+age,age,Age,years,numeric,"retained in A, B, C",9,2.25,8,1
+bp,bp,Blood pressure,mmHg,numeric,"retained in A, B, C",12,3.00,10,2
+sg,sg,Urine specific gravity,ordered categories,categorical,"retained in A, B, C",47,11.75,42,5
+al,al,Urine albumin,dipstick grade 0–5,categorical,"retained in A, B, C",46,11.50,41,5
+su,su,Urine sugar,dipstick grade 0–5,categorical,"retained in A, B, C",49,12.25,44,5
+rbc,rbc,Urine red cell status,normal / abnormal,categorical,"retained in A, B, C",152,38.00,143,9
+pc,pc,Urine pus cell status,normal / abnormal,categorical,"retained in A, B, C",65,16.25,56,9
+pcc,pcc,Pus cell clumps,present / notpresent,categorical,"retained in A, B, C",4,1.00,0,4
+ba,ba,Bacteria,present / notpresent,categorical,"retained in A, B, C",4,1.00,0,4
+bgr,bgr,Random blood glucose,mg/dL,numeric,"retained in A, B, C",44,11.00,38,6
+bu,bu,Blood urea,mg/dL,numeric,"retained in A, B, C",19,4.75,13,6
+sc,sc,Serum creatinine,mg/dL,numeric,"retained in A, B, C",17,4.25,12,5
+sod,sod,Sodium,mEq/L,numeric,"retained in A, B, C",87,21.75,82,5
+pot,pot,Potassium,mEq/L,numeric,"retained in A, B, C",88,22.00,83,5
+hemo,hemo,Haemoglobin,UCI description: gms,numeric,observed A / masked B / omitted C,52,13.00,46,6
+pcv,pcv,Packed cell volume,unit unspecified in UCI description,numeric,observed A / masked B / omitted C,71,17.75,67,4
+wbcc,wc,White blood cell count,cells/cubic mm,numeric,observed A / masked B / omitted C,106,26.50,99,7
+rbcc,rc,Blood red cell count,millions/cubic mm,numeric,observed A / masked B / omitted C,131,32.75,124,7
+htn,htn,Hypertension,yes / no,categorical,"retained in A, B, C",2,0.50,0,2
+dm,dm,Diabetes mellitus,yes / no,categorical,"retained in A, B, C",2,0.50,0,2
+cad,cad,Coronary artery disease,yes / no,categorical,"retained in A, B, C",2,0.50,0,2
+appet,appet,Appetite,good / poor,categorical,"retained in A, B, C",1,0.25,0,1
+pe,pe,Pedal oedema,yes / no,categorical,"retained in A, B, C",1,0.25,0,1
+ane,ane,Anaemia,yes / no,categorical,"excluded in primary A, B, C",1,0.25,0,1
+class,class,Recorded CKD status,ckd / notckd,categorical,outcome only,0,0.00,0,0

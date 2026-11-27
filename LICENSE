@@ -1,0 +1,9 @@
+LICENSE STATUS — PENDING AUTHOR APPROVAL
+
+This repository draft contains original research code, notebooks, figures and documentation authored for the CKD study. The authors have not yet selected and confirmed a public license for these original materials.
+
+Until a license is added and confirmed by all relevant rights holders, no open-source reuse, modification or redistribution permission is granted for the original code, notebooks, figures or documentation. Public visibility of a repository does not itself grant such permission.
+
+The normalized UCI Chronic Kidney Disease dataset is derived from the dataset by Rubini, Soundarapandian and Eswaran (2015), UCI Machine Learning Repository, DOI: 10.24432/C5G020. The upstream dataset is distributed under the Creative Commons Attribution 4.0 International license (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/. The dataset attribution and license apply to the dataset, not automatically to the authors' original code or documentation.
+
+Before making this repository public, the authors should agree on a code/documentation license (for example, MIT for code and CC BY 4.0 for documentation) and replace this notice with the approved license text and any necessary third-party notices.

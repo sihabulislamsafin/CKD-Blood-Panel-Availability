@@ -1,0 +1,42 @@
+{
+  "csv_sha256_normalized": "48e22a20df71f3996cdc4b48ee201fb52dae0d4352d4908eded3d6566abed3f3",
+  "records": 400,
+  "predictors": 24,
+  "label_counts": {
+    "ckd": 250,
+    "notckd": 150
+  },
+  "missing_predictor_cells": 1012,
+  "total_predictor_cells": 9600,
+  "complete_records_by_label": {
+    "ckd": 43,
+    "notckd": 115
+  },
+  "excess_exact_duplicate_full_rows": 0,
+  "excess_exact_duplicate_predictor_vectors": 0,
+  "patient_id_in_source": false,
+  "panel_fields": [
+    "hemo",
+    "pcv",
+    "rbcc",
+    "wbcc"
+  ],
+  "panel_missing_k0_to_k4_by_label": {
+    "ckd": [
+      122,
+      24,
+      42,
+      20,
+      42
+    ],
+    "notckd": [
+      141,
+      1,
+      4,
+      1,
+      3
+    ]
+  },
+  "rows_with_at_least_one_observed_panel_value": 355,
+  "label_blocks_in_original_order": 2
+}

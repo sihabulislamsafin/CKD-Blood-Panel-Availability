@@ -1,0 +1,7 @@
+model,condition,TP,FN,FP,TN
+Logistic Regression,A,248,2,0,150
+Logistic Regression,B,250,0,11,139
+Logistic Regression,C,248,2,1,149
+Random Forest,A,249,1,2,148
+Random Forest,B,250,0,73,77
+Random Forest,C,249,1,1,149

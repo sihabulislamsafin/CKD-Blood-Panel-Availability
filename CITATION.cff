@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use the research software or analysis materials in this repository, please cite it as follows."
+title: "CKD Classification Under Simulated Loss of Four Hematological Measurements: Research Code and Analysis Materials"
+version: 0.1.0
+authors:
+  - family-names: Safin
+    given-names: Sihabul Islam
+    orcid: "https://orcid.org/0009-0004-4544-5887"
+  - family-names: Ara
+    given-names: Ferdous
+    orcid: "https://orcid.org/0000-0002-4100-9701"
+abstract: "Reproducible analysis materials for a paired comparison of masked and reduced-feature models for classifying recorded chronic kidney disease status under simulated loss of four hematological measurements."
+keywords:
+  - chronic kidney disease
+  - machine learning
+  - missing data
+  - feature availability
+  - reproducible research

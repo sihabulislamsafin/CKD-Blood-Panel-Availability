@@ -1,0 +1,26 @@
+{
+  "primary_split_seed": 42,
+  "alternative_split_seeds": [
+    17,
+    73,
+    101
+  ],
+  "forest_seed": 42,
+  "bootstrap_draws": 2000,
+  "bootstrap_seed": 20261125,
+  "threshold": 0.5,
+  "analysis_unit": "source record",
+  "bootstrap_condition": "fixed seed-42 out-of-fold predictions",
+  "positive_label": "ckd",
+  "missingness_control": "primary split, 23 binary missing flags, natural inputs, anaemia excluded",
+  "python": "3.12.14",
+  "environment": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8",
+    "scipy": "1.17.0",
+    "joblib": "1.5.3",
+    "threadpoolctl": "3.6.0"
+  }
+}
